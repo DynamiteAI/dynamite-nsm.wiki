@@ -26,13 +26,13 @@ There is no perfect way to benchmark the number of CPUs needed for a given insta
 
 Like CPUs, there is no set formula for determining the amount of RAM needed and depends largely on the scripts you have enabled.
 
-| Throughput | RAM (Lower Bound) | RAM (Upper Bound) |
-|------------|-------------------|-------------------|
-| 200 Mbps   | 8GB               | 24GB              |
-| 400 Mbps   | 16GB              | 48GB              |
-| 600 Mbps   | 24GB              | 72GB              |
-| 800 Mbps   | 32GB              | 96GB              |
-| 1Gbps      | 40GB              | 120GB             |
+| Throughput | RAM (Spike Traffic) | RAM (Consistent Traffic) |
+|------------|---------------------|--------------------------|
+| 200 Mbps   | 8GB                 | 24GB                     |
+| 400 Mbps   | 16GB                | 48GB                     |
+| 600 Mbps   | 24GB                | 72GB                     |
+| 800 Mbps   | 32GB                | 96GB                     |
+| 1Gbps      | 40GB                | 120GB                    |
 
 ### Disk
 Disk IO operations are a huge consideration as Zeek/Suricata logs are first written to disk before being processed. This results in quite a few R/W operations taking place before they are sent to the upstream forwarder. A solid-state drive is recommended.
