@@ -34,6 +34,10 @@ Like CPUs, there is no set formula for determining the amount of RAM needed and 
 | 800 Mbps   | 32GB                | 96GB                     |
 | 1Gbps      | 40GB                | 120GB                    |
 
+```
+Disable any Swap space!!!
+```
+
 ### Disk
 Disk IO operations are a huge consideration as Zeek/Suricata logs are first written to disk before being processed. This results in quite a few R/W operations taking place before they are sent to the upstream forwarder. A solid-state drive is recommended.
 
