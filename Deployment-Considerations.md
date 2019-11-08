@@ -59,3 +59,17 @@ The agent has been tested on all the operating systems below, however, we recomm
 | ![centos-logo](https://github.com/vlabsio/dynamite-nsm/raw/master/img/centos.png) CentOS             | 7.2 - 7.5         |
 | ![rhel-logo](https://github.com/vlabsio/dynamite-nsm/raw/master/img/rhel.png)     RHEL               | 7.3 - 7.6         |
 | ![ubuntu-logo](https://github.com/vlabsio/dynamite-nsm/raw/master/img/ubuntu.png) Ubuntu             | 17.04 - 18.10     |
+
+# Standalone Monitor Deployment
+
+The standalone monitor or just "monitor" for the sake of simplicity, runs an ElasticSearch stack and is responsible for receiving, enriching, and storing network events.
+
+The minimum requirements for the monitor are:
+
+- 8 CPUs
+- 16 GB RAM
+- 500 GB Harddrive 
+
+```
+Disable any Swap space!!!
+```
