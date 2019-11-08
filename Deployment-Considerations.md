@@ -49,3 +49,13 @@ Disk IO operations are a huge consideration as Zeek/Suricata logs are first writ
 | 800 Mbps   | 200 MB/s       |
 | 1Gbps      | 250 MB/s       |
 
+### Operating System
+
+The agent has been tested on all the operating systems below, however, we recommend RedHat 7.6 server or Ubuntu 18.04 server for the best experience.
+
+| Operating System | Version       |
+|------------------|---------------|
+| ![amazon-logo](https://github.com/vlabsio/dynamite-nsm/raw/master/img/amazon_linux.png) Amazon Linux | 2018.01 - 2018.03 |
+| ![centos-logo](https://github.com/vlabsio/dynamite-nsm/raw/master/img/centos.png) CentOS             | 7.2 - 7.5         |
+| ![rhel-logo](https://github.com/vlabsio/dynamite-nsm/raw/master/img/rhel.png)     RHEL               | 7.3 - 7.6         |
+| ![ubuntu-logo](https://github.com/vlabsio/dynamite-nsm/raw/master/img/ubuntu.png) Ubuntu             | 17.04 - 18.10     |
