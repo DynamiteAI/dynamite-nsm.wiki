@@ -1,5 +1,3 @@
-# Deployment Considerations
-
 The Dynamite is responsible for monitoring traffic on a network interface(s), performing some initial analysis, and forwarding them on to a Logstash collector.
 
 This document provides general guidance for designing and building appliances to serve as Dynamite Agents and Monitors.  The intent is to be able to leverage commodity hardware at a minimal cost while enabling maximum performance at the target network traffic inspection rates.  
