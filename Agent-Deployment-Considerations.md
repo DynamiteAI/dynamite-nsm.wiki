@@ -1,8 +1,8 @@
-Agents are responsible for monitoring traffic on a network interface(s), performing some initial analysis, and forwarding them on to a Logstash collector.
+Agents are responsible for monitoring traffic on a network interface(s), performing some initial analysis, and forwarding them on to a LogStash collector.
 
 This document provides general guidance for designing and building appliances to serve as Dynamite Agents and Monitors.  The intent is to be able to leverage commodity hardware at a minimal cost while enabling maximum performance at the target network traffic inspection rates.  
 
-Note that while these recommendations apply to physical appliances the specifications below can also be used as a reference for creating virtual machines to serve as Agents and Monitors, however the target traffic inspection rates are generally lower due to many performance limiting factors involved in the hypervisors use and emulation of hardware.  If creating a virtual server to act as a Dynamite Agent, consider using PCIe passthrough to assign physical NICs to the agent VM.  This serves to bypass some of the hypervisor overhead, offering maximum traffic inspection performance from a SPAN, tap or packet aggregation device.
+Note that while these recommendations apply to physical appliances the specifications below can also be used as a reference for creating virtual machines to serve as Agents and Monitors, however, the target traffic inspection rates are generally lower due to many performance limiting factors involved in the hypervisors use and emulation of hardware.  If creating a virtual server to act as a Dynamite Agent, consider using PCIe passthrough to assign physical NICs to the agent VM.  This serves to bypass some of the hypervisor overhead, offering maximum traffic inspection performance from a SPAN, tap or packet aggregation device.
 
 ### CPUs
 
@@ -16,13 +16,12 @@ Choosing the right CPUs can have a major impact on overall system performance.  
 
 #### General Guidelines
 
-| Throughput | CPUs | Suricata/Zeek Worker Threads |
-|------------|------|------------------------------|
-| 200 Mbps   | 3    | 2                            |
-| 400 Mbps   | 5    | 4                            |
-| 600 Mbps   | 7    | 6                            |
-| 800 Mbps   | 9    | 8                            |
-| 1Gbps      | 11   | 10                           |
+| Agent Size | Max Sustained Throughput | CPU/Cores | Threads |
+|------------|--------------------------|-----------|---------|
+| Mini       | 500 Mbps                 | 8         | 16      |
+| Small      | 1 Gbps                   | 16        | 32      |
+| Medium     | 6 Gbps                   | 36        | 72      |
+| Large      | 12 Gbps                  | 72        | 144     |
 
 ### Memory (RAM)
 
@@ -34,13 +33,12 @@ As with CPU, the type and amount of RAM heavily influence system performance.  T
 
 #### General Guidelines
 
-| Throughput | RAM (Spike Traffic) | RAM (Consistent Traffic) |
-|------------|---------------------|--------------------------|
-| 200 Mbps   | 8GB                 | 24GB                     |
-| 400 Mbps   | 16GB                | 48GB                     |
-| 600 Mbps   | 24GB                | 72GB                     |
-| 800 Mbps   | 32GB                | 96GB                     |
-| 1Gbps      | 40GB                | 120GB                    |
+| Agent Size | Max Sustained Throughput | RAM (GB) |
+|------------|--------------------------|----------|
+| Mini       | 500 Mbps                 | 32       |
+| Small      | 1 Gbps                   | 64       |
+| Medium     | 6 Gbps                   | 320      |
+| Large      | 12 Gbps                  | 512      |
 
 ### Inspection Network Interfaces
 
@@ -69,6 +67,15 @@ The data storage volume should be configured with:
 - 10K RPM HDD or SSD (higher I/O but fewer possible read/write operations over lifespan)
 - All drives the same make/model
 - RAID 0 for fast I/O 
+
+#### General Guidelines
+
+| Agent Size | Max Sustained Throughput | Data Storage (TB) |
+|------------|--------------------------|-------------------|
+| Mini       | 500 Mbps                 | 1                 |
+| Small      | 1 Gbps                   | 2                 |
+| Medium     | 6 Gbps                   | 8                 |
+| Large      | 12 Gbps                  | 16                |
 
 ### Operating System
 
