@@ -9,4 +9,4 @@ Dynamite NSM is also capable of deploying the various `monitor` components on mu
 
 ## Prerequisites
 
-- Check to see your [operating system](/wiki/Supported-Operating-Systems) is supported.
+- Check to see your [operating system](wiki/Supported-Operating-Systems) is supported.
