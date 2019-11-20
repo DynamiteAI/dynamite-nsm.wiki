@@ -1,6 +1,10 @@
 Monitors combine LogStash, ElasticSearch, and Kibana into a single instance, and receive traffic from the agents.
 
-This document provides general guidelines for designing and building appliances to serve as Dynamite Monitors. 
+This document provides general guidelines for designing and building appliances to serve as Dynamite Monitors.
+
+### Standalone vs Cluster Deployment
+
+For anything beyond 2500 events per second, a multi-node cluster should be considered, and that LogStash should be run on its own instance/server.
 
 
 ### CPUs
