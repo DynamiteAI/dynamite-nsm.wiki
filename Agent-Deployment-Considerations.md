@@ -79,7 +79,7 @@ The data storage volume should be configured with:
 
 ### Operating System
 
-The agent has been tested on all the operating systems below, however, we recommend RedHat 7.6 server or Ubuntu 18.04 server for the best experience.
+The agent has been tested on all the operating systems below, however, we recommend CentOS 7.6 server or Ubuntu 18.04 server for the best experience.
 
 | Operating System | Version       |
 |------------------|---------------|
