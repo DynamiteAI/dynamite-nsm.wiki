@@ -2,7 +2,7 @@ Agents are responsible for monitoring traffic on a network interface(s), perform
 
 This document provides general guidance for designing and building appliances to serve as Dynamite Agents.  The intent is to be able to leverage commodity hardware at a minimal cost while enabling maximum performance at the target network traffic inspection rates.  
 
-Note that while these recommendations apply to physical appliances the specifications below can also be used as a reference for creating virtual machines to serve as Agents and Monitors, however, the target traffic inspection rates are generally lower due to many performance limiting factors involved in the hypervisors use and emulation of hardware.  If creating a virtual server to act as a Dynamite Agent, consider using PCIe passthrough to assign physical NICs to the agent VM.  This serves to bypass some of the hypervisor overhead, offering maximum traffic inspection performance from a SPAN, tap or packet aggregation device.
+> Note that while these recommendations apply to physical appliances the specifications below can also be used as a reference for creating virtual machines to serve as Agents and Monitors, however, the target traffic inspection rates are generally lower due to many performance limiting factors involved in the hypervisors use and emulation of hardware.  If creating a virtual server to act as a Dynamite Agent, consider using PCIe passthrough to assign physical NICs to the agent VM.  This serves to bypass some of the hypervisor overhead, offering maximum traffic inspection performance from a SPAN, tap or packet aggregation device.
 
 ### CPUs
 
