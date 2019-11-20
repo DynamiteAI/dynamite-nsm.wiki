@@ -11,3 +11,4 @@ Dynamite NSM is also capable of deploying the various `monitor` components on mu
 
 - Check to see your [operating system](Supported-Operating-Systems) is supported.
 - Ensure you have at least `Python 2.7.1` installed.
+- Ensure you have the corresponding version of [pip](https://www.w3schools.com/python/python_pip.asp) installed.
