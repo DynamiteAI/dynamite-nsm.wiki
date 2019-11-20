@@ -19,3 +19,7 @@ Dynamite NSM is also capable of deploying the various `monitor` components on mu
 
 1. Install using Python pip tool. Note that `root` access is required, as this command requires the ability to make system changes. `sudo pip install dynamite-nsm`
 2. Confirm the installation was successful `sudo dynamite -h`
+
+## Usage
+
+The Dynamite Toolset is documented [here](Dynamite-Toolset-Usage)
