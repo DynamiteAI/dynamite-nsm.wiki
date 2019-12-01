@@ -1,0 +1,1 @@
+![Dashboard Overview](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/walkthroughs/event_dashboard_overview.png)
