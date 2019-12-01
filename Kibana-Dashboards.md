@@ -74,3 +74,6 @@ These dashboards are organized by directionality, and work best over > 24-hour t
 
 The statistics module is useful for keeping track of what sensors (agents and NetFlow exporters) you have deployed throughout your environment.
 
+## Dynamite Lab
+
+There is a fourth module that eagle-eyed users may have glimpsed from the above screenshots: [DynamiteLab](DynamiteLab). DynamiteLab is an optional module that can be installed through the command-line, and provides additional data exploration through the DynamiteSDK.
