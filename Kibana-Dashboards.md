@@ -37,4 +37,23 @@ If you have installed the agent within your environment you can gain additional 
 - SNMP
 - SSH
 
+## Alert Module
 
+![Alert Dashboard](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-suricata-alerts.png)
+
+The alert module compliments the event module by drawing attention to events that may be indicative of malicious behavior. The core dashboards here are the alert and threat dashboards.
+
+- The alert dashboard provides a general overview of alerts organized by criticality.
+- The threat dashboard provides a similar view, but organizes alerts by:
+  - Public attacker IPs
+  - Detection Signatures
+  - IP Reputations
+  - Known Vulnerabilities (CVEs)
+
+This module also provides a collection of dashboards for application protocol specific alerting.
+  - DNS
+  - HTTP
+  - SSH
+  - TLS
+  - SMB
+  - NFS
