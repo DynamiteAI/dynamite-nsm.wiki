@@ -9,5 +9,5 @@ DynamiteNSM relies on Kibana for visualization. These visualizations can be brok
 3. **Baselines** are available only to users who install our agent. They take advantage of the Zeek based [Netbase](https://github.com/pmphry/netbase) scripts. These scripts snapshot local assets on a set interval and record relevant metrics ([documented here](https://dynamite-sdk-lite.s3-us-west-2.amazonaws.com/dynamite_sdk/objects/baselines.html#the-interval)). 
 
 4. **Statistics** capture information about the current deployment. There are three kinds of statistic dashboards: 
-  1. Agent-based statistics for both Zeek and Suricata, which record metrics like average memory consumption.
-  2. NetFlow based statistics for users who take advantage of NetFlow + agent  hybrid deployments
+   - Agent-based statistics for both Zeek and Suricata, which record metrics like average memory consumption.
+   - NetFlow based statistics for users who take advantage of NetFlow + agent  hybrid deployments
