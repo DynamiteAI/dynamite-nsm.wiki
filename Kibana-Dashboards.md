@@ -68,7 +68,7 @@ These dashboards are organized by directionality, and work best over > 24-hour t
 - Internal ⇢ Internal or External - Traffic being sent from an internal host to either an internal or external host from the perspective of the **originator** host.
 - External ⇢ Internal Traffic being sent from an external host to an internal host from the perspective of the **originator** host.
 
-## Statistics
+## Statistics Module
 
 ![Statistics Overview](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-stats-overview.png)
 
@@ -76,4 +76,4 @@ The statistics module is useful for keeping track of what sensors (agents and Ne
 
 ## Dynamite Lab
 
-There is a fourth module that eagle-eyed users may have glimpsed from the above screenshots: [DynamiteLab](DynamiteLab). DynamiteLab is an optional module that can be installed through the command-line, and provides additional data exploration through the DynamiteSDK.
+There is a fourth module that eagle-eyed users may have glimpsed from the above screenshots: [DynamiteLab](DynamiteLab). DynamiteLab is an optional module that can be installed through the command-line and provides additional data exploration through the DynamiteSDK.
