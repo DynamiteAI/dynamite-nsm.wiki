@@ -1,5 +1,7 @@
 ![Dashboard Overview](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/walkthroughs/event_dashboard_overview.png)
 
+## Modules
+
 DynamiteNSM relies on Kibana for visualization. These visualizations can be broken down into four main modules:
 
 1. **Events**  are high-level conversations between two hosts. Events contain information such as the source and destination IP and port, the number of bytes transmitted or received. In addition, these dashboards make some best guesses as to who is the client vs. server in the conversation and will derive information such as the city and country from which an IP address is associated.  **Users that install our agent instead of relying on NetFlow exporters can take advantage of lower-level Application Protocol dashboards**.
