@@ -8,6 +8,11 @@ Either way, suggest reading our sizing guides for both [monitors](Monitor-Deploy
 
 ![Monitor Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-monitor-install.png)
 
+**Become root user**
+```
+sudo -i
+```
+
 For the purposes of simplicity, we will assume that we are installing all the monitor components on the same machine.
 
 This can be accomplished by running the following commands on a properly sized machine. Note that the order does matter in this case.
@@ -60,3 +65,43 @@ Once started relevant services will be available at the below locations (unless 
 | Logstash (NetFlow Pipeline) | tcp://localhost:2055  | N/A      |
 
 > Be sure that any firewall rules have been created to allow the above services to be accessible. 
+
+> If you open up any of the Kibana dashboards and are greeted with errors, know that this is expected behavior when no events have been received yet. 
+
+## Installing the Agent
+
+The Dynamite agent should be installed once your monitor is up and running.
+
+> We recommend that agents be deployed on separate hardware than the monitor instance.
+
+Before getting started **become root user**.
+
+```
+sudo -i
+```
+
+Firstly, ensure that your agent machine can contact the monitor.
+
+```
+nmap -p 5044 $MONITOR_IP
+```
+
+Before you can begin the installation, prepare the agent machine. This downloads needed requirements and linux-development-kernel-headers for your distribution. 
+
+`dynamite prepare agent`
+
+Once preparation is complete, **reboot**. This step is absolutely required for installation to be a success. 
+
+If the above is the case you're ready to install your agent. So for example, if your monitor is hosted on `192.168.0.221 with a mon0 interface use the below command`
+
+![Agent Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-agent-install.png)
+
+```
+dynamite install agent --interface mon0 --ls-host 192.168.0.221 --agent-label LAN-SEG1
+```
+
+> Note that you can add additional interfaces later on if needed.
+
+> Agent installation can take a while, you may wish to do several in parallel once you get the hang of it.
+
+> Adding a `--debug` flag can help you identify issues with installation.
