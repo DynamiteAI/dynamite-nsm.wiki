@@ -100,11 +100,11 @@ reboot
 
 If the above is the case you're ready to install your agent. So for example, if your monitor is hosted on `192.168.0.221` with a `mon0` interface use the below command
 
-![Agent Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-agent-install.png)
-
 ```
 dynamite install agent --interface mon0 --ls-host 192.168.0.221 --agent-label LAN-SEG1
 ```
+
+![Agent Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-agent-install.png)
 
 > Note that you can add additional interfaces later on if needed.
 
