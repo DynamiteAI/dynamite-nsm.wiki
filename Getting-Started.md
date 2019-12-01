@@ -56,3 +56,5 @@ Once started relevant services will be available at the below locations (unless 
 | Kibana                      | http://localhost:5601 | elastic  |
 | Logstash (Agent Pipeline)   | tcp://localhost:5044  | N/A      |
 | Logstash (NetFlow Pipeline) | tcp://localhost:2055  | N/A      |
+
+> Be sure that any firewall rules have been created to allow the above services to be accessible. 
