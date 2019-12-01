@@ -112,7 +112,7 @@ dynamite install agent --interface mon0 --ls-host 192.168.0.221 --agent-label LA
 
 Towards the end of the installation process, you will enter into several configurations TUIs. You can use these interfaces to select which signatures and rules you would like to enable. 
 
-![Zeek Script Configure](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-zeek-script-configure.png) 
+![Zeek Script Configure](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-zeek-script.configure.png) 
 
 The configurations will also provide the ability to select additional network interfaces to monitor. 
 
