@@ -4,6 +4,8 @@ If you, however, do not expect above 2500 events-per-second then installing the 
 
 Either way, suggest reading our sizing guides for both [monitors](Monitor-Deployment-Considerations) and [agents](Monitor-Deployment-Considerations) before proceeding. 
 
+Also be sure that your operating system is [supported](Supported-Operating-Systems).
+
 ## Installing the Monitor
 
 ![Monitor Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-monitor-install.png)
