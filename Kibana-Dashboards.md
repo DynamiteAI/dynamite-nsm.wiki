@@ -28,6 +28,8 @@ The event module is the heart of DynamiteNSM, originally forked from [ElastiFlow
   - **Flow Records**: View the original network events.
 
 ### Agent Specific Dashboards
+![Alert Dashboard](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-zeek-ssh.png)
+
 If you have installed the agent within your environment you can gain additional insight into application layer protocol events. We are constantly adding new application protocol support, so expect this list to grow often.
 
 - DHCP
