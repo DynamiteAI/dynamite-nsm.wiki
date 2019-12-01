@@ -6,6 +6,8 @@ Either way, suggest reading our sizing guides for both [monitors](Monitor-Deploy
 
 ## Installing the Monitor
 
+![Monitor Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-monitor-install.png)
+
 For the purposes of simplicity, we will assume that we are installing all the monitor components on the same machine.
 
 This can be accomplished by running the following commands on a properly sized machine. Note that the order does matter in this case.
