@@ -22,4 +22,4 @@ Dynamite NSM is also capable of deploying the various `monitor` components on mu
 
 ## Usage
 
-The Dynamite Toolset is documented [here](Dynamite-Toolset-Usage).
+The Dynamite Toolset is documented [here](Command-line-Usage).
