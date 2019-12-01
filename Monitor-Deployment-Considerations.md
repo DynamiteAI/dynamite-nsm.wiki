@@ -15,7 +15,7 @@ For anything beyond 2500 events per second, a multi-node cluster should be consi
 | 1000              | 8          |
 | 2500              | 12         |
 
-### Memory (RAM)
+### Memory/Disk/Heap
 
 | Events per Second | RAM (GB) | Disk (30-days) | ES JVM Heap | LS JVM Heap |
 |-------------------|----------|----------------|-------------|-------------|
