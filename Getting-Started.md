@@ -92,6 +92,10 @@ Before you can begin the installation, prepare the agent machine. This downloads
 
 Once preparation is complete, **reboot**. This step is absolutely required for installation to be a success. 
 
+```
+reboot
+```
+
 If the above is the case you're ready to install your agent. So for example, if your monitor is hosted on `192.168.0.221` with a `mon0` interface use the below command
 
 ![Agent Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-agent-install.png)
@@ -105,3 +109,11 @@ dynamite install agent --interface mon0 --ls-host 192.168.0.221 --agent-label LA
 > Agent installation can take a while, you may wish to do several in parallel once you get the hang of it.
 
 > Adding a `--debug` flag can help you identify issues with installation.
+
+Towards the end of the installation process, you will enter into several configurations TUIs. You can use these interfaces to select which signatures and rules you would like to enable. 
+
+![Zeek Script Configure](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-zeek-script-configure.png) 
+
+The configurations will also provide the ability to select additional network interfaces to monitor. 
+
+![Zeek Node Configure](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-zeek-configure.png) 
