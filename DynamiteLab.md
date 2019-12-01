@@ -39,9 +39,51 @@ max_results = 20000
 
 ### First Usage
 Once installed DynamiteLab can be started with the following command:
+
 `dynamite start lab`
 
 Ensure that it is running and configured properly.
+
 `dynamite profile lab`
 
 If it is, the lab will now be accessible at `127.0.0.1:8000`. You should be able to login with the `jupyter` user and the password you defined during installation.
+
+### SDK Documentation
+The SDK is documented in detail [here](https://dynamite-sdk-lite.s3-us-west-2.amazonaws.com/index.html)
+
+### Troubleshooting
+
+#### JupyterHub fails to start.
+A botched JupyterHub installation will prevent the lab from starting properly. 
+
+1. Check that you can run `jupyterhub -h` from a shell with root access. If you cannot, install JupyterHub manually.
+2. Try restarting your shell (logout/login) or resource your environment variables.
+
+#### JupyterHub is started, but I can't access the environment at the lab provided.
+
+1. Check to see if you have a local firewall enabled such as:
+  - firewalld
+  - IPTables
+  - UFW
+
+#### My DynamiteSDK is failing to import.
+
+1. Check to see if the SDK is installed in a globally accessible path such as: `/usr/lib/python3.6/dist-packages/dynamite_sdk_lite-0.1-py3.6.egg`. Run through the installation process described [here](https://github.com/DynamiteAI/dynamite-sdk-lite).
+
+2. Check that all dependency libraries installed successfully. If not, attempt to install them manually.
+```
+pip3 install pandas
+pip3 install python-dateutil
+pip3 install elasticsearch
+```
+
+#### My DynamiteSDK is failing to authenticate.
+
+1. Check that your configuration is available at `/etc/dynamite/dynamite_sdk/config.cfg` and readable by the `jupyter` user.
+
+2. Check for typos in the `elasticsearch_user` and `elasticsearch_password`.
+
+3. Can you curl ElasticSearch?
+```
+curl -u username:password http://my-elasticsearch-host:9200
+```
