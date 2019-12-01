@@ -30,4 +30,11 @@ The event module is the heart of DynamiteNSM, originally forked from [ElastiFlow
 ### Agent Specific Dashboards
 If you have installed the agent within your environment you can gain additional insight into application layer protocol events. We are constantly adding new application protocol support, so expect this list to grow often.
 
+- DHCP
+- DNS
+- HTTP
+- SIP
+- SNMP
+- SSH
+
 
