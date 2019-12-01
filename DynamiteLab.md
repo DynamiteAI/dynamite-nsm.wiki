@@ -35,4 +35,13 @@ max_results = 20000
 
 #### Search
 - *timeout*: The max number of seconds to wait for a query to complete before cutting it short. 
-- *max_results*: The max number of results to return in a single dataframe (or results array).
+- *max_results*: The max number of results to return in a single `pandas.Dataframe` (or `results` array).
+
+### First Usage
+Once installed DynamiteLab can be started with the following command:
+`dynamite start lab`
+
+Ensure that it is running and configured properly.
+`dynamite profile lab`
+
+If it is, the lab will now be accessible at `127.0.0.1:8000`. You should be able to login with the `jupyter` user and the password you defined during installation.
