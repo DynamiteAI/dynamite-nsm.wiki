@@ -27,4 +27,7 @@ The event module is the heart of DynamiteNSM, originally forked from [ElastiFlow
   - **Traffic Details**: Discover additional relationships in your traffic like IP protocol versions and source/destination VLANs.
   - **Flow Records**: View the original network events.
 
+### Agent Specific Dashboards
+If you have installed the agent within your environment you can gain additional insight into application layer protocol events. We are constantly adding new application protocol support, so expect this list to grow often.
+
 
