@@ -132,3 +132,25 @@ Some advanced users may also wish to further configure Zeek via `zeekctl`. We've
 ```
 dynamite configure agent --zeek-shell
 ```
+
+If at anytime the IP address of the monitor changes, you can "re-point" the agent via the `point` command.
+
+```
+dynamite point agent --ls-host $NEW_IP_ADDRESS --ls-port 5044
+```
+
+## Validating the Agent Installation
+
+Once installed run `dynamite profile agent` to validate all components installed correctly.
+
+If they did you can start the agent.
+
+```
+dynamite start agent
+```
+
+Relevant logs are:
+
+- Zeek Current Log Directory: `/opt/dynamite/zeek/logs/current/`
+- Suricata Log Directory `/var/log/dynamite/suricata/`
+- Filebeat Log: `/opt/dynamite/filebeat/logs/filebeat`
