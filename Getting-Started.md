@@ -47,3 +47,12 @@ Additionally, if you suspect an issue, be sure to check the relevant log locatio
 - Elasticsearch - `/var/dynamite/elasticsearch/dynamite-cluster.log`
 - Logstash - `/var/dynamite/logstash/logstash-plain.log`
 - Kibana - `/var/log/dynamite/kibana/kibana.log`
+
+Once started relevant services will be available at the below locations (unless overridden during installation):
+
+| Application                 | URL                   | Username |
+|-----------------------------|-----------------------|----------|
+| Elasticsearch               | http://localhost:9200 | elastic  |
+| Kibana                      | http://localhost:5601 | elastic  |
+| Logstash (Agent Pipeline)   | tcp://localhost:5044  | N/A      |
+| Logstash (NetFlow Pipeline) | tcp://localhost:2055  | N/A      |
