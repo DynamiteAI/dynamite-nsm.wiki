@@ -1,3 +1,5 @@
+![DynamiteLab](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-lab-notebook-open.png)
+
 DynamiteLab provides the ability to work directly with your network data through a simple Python SDK. The lab has two major components:
 
 - JupyterHub which provides an environment for creating new notebooks.
