@@ -49,7 +49,7 @@ Ensure that it is running and configured properly.
 If it is, the lab will now be accessible at `127.0.0.1:8000`. You should be able to login with the `jupyter` user and the password you defined during installation.
 
 ### SDK Documentation
-The SDK is documented in detail [here](https://dynamite-sdk-lite.s3-us-west-2.amazonaws.com/index.html)
+The SDK is documented in detail [here](https://dynamite-sdk-lite.s3-us-west-2.amazonaws.com/index.html).
 
 ### Troubleshooting
 
