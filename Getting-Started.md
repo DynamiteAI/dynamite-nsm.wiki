@@ -92,7 +92,7 @@ Before you can begin the installation, prepare the agent machine. This downloads
 
 Once preparation is complete, **reboot**. This step is absolutely required for installation to be a success. 
 
-If the above is the case you're ready to install your agent. So for example, if your monitor is hosted on `192.168.0.221 with a mon0 interface use the below command`
+If the above is the case you're ready to install your agent. So for example, if your monitor is hosted on `192.168.0.221` with a `mon0` interface use the below command
 
 ![Agent Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-agent-install.png)
 
