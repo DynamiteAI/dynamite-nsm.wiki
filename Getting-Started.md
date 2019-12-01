@@ -117,3 +117,18 @@ Towards the end of the installation process, you will enter into several configu
 The configurations will also provide the ability to select additional network interfaces to monitor. 
 
 ![Zeek Node Configure](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-zeek-configure.png) 
+
+You can access these configurations at any time via `dynamite agent configure` and specifying an interface flag.
+
+```
+--zeek-cluster
+--zeek-script
+--suricata-instance
+--suricata-rules
+```
+
+Some advanced users may also wish to further configure Zeek via `zeekctl`. We've created a shorthand command for accessing this shell.
+
+```
+dynamite configure agent --zeek-shell
+```
