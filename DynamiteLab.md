@@ -59,7 +59,7 @@ The SDK is documented in detail [here](https://dynamite-sdk-lite.s3-us-west-2.am
 A botched JupyterHub installation will prevent the lab from starting properly. 
 
 1. Check that you can run `jupyterhub -h` from a shell with root access. If you cannot, install JupyterHub manually.
-2. Try restarting your shell (logout/login) or resource your environment variables.
+2. Try restarting your shell (logout/login) or "re-source" your environment variables.
 
 #### JupyterHub is started, but I can't access the environment at the lab provided.
 
