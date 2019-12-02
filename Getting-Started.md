@@ -8,7 +8,7 @@ Also be sure that your operating system is [supported](Supported-Operating-Syste
 
 ## Installing the Monitor
 
-![Monitor Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-monitor-install.png)
+![Monitor Install](https://github.com/DynamiteAI/dynamite-nsm/raw/master/img/screenshots/dynamite-nsm-monitor-install.png)
 
 **Become root user**
 ```
@@ -104,7 +104,7 @@ If the above is the case you're ready to install your agent. So for example, if 
 dynamite install agent --interface mon0 --ls-host 192.168.0.221 --agent-label LAN-SEG1
 ```
 
-![Agent Install](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-agent-install.png)
+![Agent Install](https://github.com/DynamiteAI/dynamite-nsm/raw/master/img/screenshots/dynamite-nsm-agent-install.png)
 
 > Note that you can add additional interfaces later on if needed.
 
@@ -114,11 +114,11 @@ dynamite install agent --interface mon0 --ls-host 192.168.0.221 --agent-label LA
 
 Towards the end of the installation process, you will enter into several configurations TUIs. You can use these interfaces to select which signatures and rules you would like to enable. 
 
-![Zeek Script Configure](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-zeek-script.configure.png) 
+![Zeek Script Configure](https://github.com/DynamiteAI/dynamite-nsm/raw/master/img/screenshots/dynamite-nsm-zeek-script.configure.png) 
 
 The configurations will also provide the ability to select additional network interfaces to monitor. 
 
-![Zeek Node Configure](https://github.com/DynamiteAI/dynamite-nsm/raw/feature/jupyterhub_integration/img/screenshots/dynamite-nsm-zeek-configure.png) 
+![Zeek Node Configure](https://github.com/DynamiteAI/dynamite-nsm/raw/master/img/screenshots/dynamite-nsm-zeek-configure.png) 
 
 You can access these configurations at any time via `dynamite agent configure` and specifying an interface flag.
 
