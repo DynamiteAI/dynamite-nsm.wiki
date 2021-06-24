@@ -1,1 +1,1 @@
-DynamiteNSM documentation can be found [here](https://dynamite-nsm.readthedocs.io/en/latest/).
+DynamiteNSM documentation can be found [here](https://dynamiteai.github.io/dynamite-nsm/).
